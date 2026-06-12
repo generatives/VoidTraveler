@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="DefaultEcs" Version="0.14.1" />
-    <PackageReference Include="MessagePack" Version="2.1.115" />
+    <PackageReference Include="MessagePack" Version="2.5.301" />
     <PackageReference Include="Ruffles" Version="10.0.0" />
     <PackageReference Include="Singularity" Version="0.17.5" />
     <PackageReference Include="Tortuga" Version="1.0.6" />
